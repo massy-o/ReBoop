@@ -1,0 +1,17 @@
+[
+	{"file":"ZenkakuToHankaku.js","input":"ＡＢＣ　１２３","expected":"ABC 123"},
+	{"file":"HankakuToZenkaku.js","input":"ABC 123","expected":"ＡＢＣ　１２３"},
+	{"file":"HiraganaToKatakana.js","input":"こんにちは","expected":"コンニチハ"},
+	{"file":"KatakanaToHiragana.js","input":"コンニチハ","expected":"こんにちは"},
+	{"file":"HalfwidthKatakanaToFullwidth.js","input":"ｶﾀｶﾅ","expected":"カタカナ"},
+	{"file":"HalfwidthKatakanaToFullwidth.js","input":"ｶﾞｷﾞ","expected":"ガギ"},
+	{"file":"FullwidthKatakanaToHalfwidth.js","input":"カタカナ","expected":"ｶﾀｶﾅ"},
+	{"file":"FullwidthKatakanaToHalfwidth.js","input":"ガギ","expected":"ｶﾞｷﾞ"},
+	{"file":"JapaneseDateToISO.js","input":"2026年12月14日","expected":"2026-12-14"},
+	{"file":"JapaneseDateToISO.js","input":"期限は2026年1月5日です","expected":"期限は2026-01-05です"},
+	{"file":"WarekiToSeireki.js","input":"令和8年12月14日","expected":"2026年12月14日"},
+	{"file":"WarekiToSeireki.js","input":"平成元年","expected":"1989年"},
+	{"file":"CRC32Checksum.js","input":"hello","expected":"3610a686"},
+	{"file":"CRC32Checksum.js","input":"123456789","expected":"cbf43926"},
+	{"file":"TimestampToISO.js","input":"1700000000","expected":"2023-11-14T22:13:20.000Z"}
+]

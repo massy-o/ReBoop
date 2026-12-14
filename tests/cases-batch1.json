@@ -1,0 +1,15 @@
+[
+	{"file":"Base32Encode.js","input":"hello","expected":"NBSWY3DP"},
+	{"file":"Base32Encode.js","input":"hi","expected":"NBUQ===="},
+	{"file":"Base32Decode.js","input":"NBSWY3DP","expected":"hello"},
+	{"file":"Base32Decode.js","input":"NBUQ====","expected":"hi"},
+	{"file":"MorseEncode.js","input":"SOS","expected":"... --- ..."},
+	{"file":"MorseEncode.js","input":"hi there","expected":".... .. / - .... . .-. ."},
+	{"file":"MorseDecode.js","input":"... --- ...","expected":"SOS"},
+	{"file":"CaesarEncode.js","input":"Hello, World!","expected":"Khoor, Zruog!"},
+	{"file":"CaesarDecode.js","input":"Khoor, Zruog!","expected":"Hello, World!"},
+	{"file":"AtbashCipher.js","input":"Hello","expected":"Svool"},
+	{"file":"BinaryEncodeText.js","input":"Hi","expected":"01001000 01101001"},
+	{"file":"BinaryDecodeText.js","input":"01001000 01101001","expected":"Hi"},
+	{"file":"QuotedPrintableEncode.js","input":"café","expected":"caf=C3=A9"}
+]
