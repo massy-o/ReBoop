@@ -1,6 +1,8 @@
 
 # Boop.
 
+> **Fork note:** This is a community fork of [IvanMathy/Boop](https://github.com/IvanMathy/Boop) (MIT), revived to build on current Xcode and macOS. The original app is by Ivan Mathy. This fork is not affiliated with the original project.
+
 
 <p align="center">
 

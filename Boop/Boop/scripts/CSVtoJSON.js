@@ -13,8 +13,22 @@ const Papa = require('@boop/papaparse.js');
 
 function main(state) {
     try {
-        const { data } = Papa.parse(state.text, { header:true });
-        state.text = JSON.stringify(data, null, 2);
+        const result = Papa.parse(state.text.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n"), {
+            header: true,
+            newline: "\n",
+            skipEmptyLines: "greedy"
+        });
+
+        const quoteError = result.errors.find(error =>
+            error.code === "MissingQuotes" || error.code === "InvalidQuotes"
+        );
+
+        if (quoteError) {
+            state.postError(quoteError.message || "Invalid CSV");
+            return;
+        }
+
+        state.text = JSON.stringify(result.data, null, 2);
     }
     catch(error) {
         state.postError("Invalid CSV")
