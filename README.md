@@ -1,8 +1,6 @@
+# ReBoop
 
-# Boop.
-
-> **Fork note:** This is a community fork of [IvanMathy/Boop](https://github.com/IvanMathy/Boop) (MIT), revived to build on current Xcode and macOS. The original app is by Ivan Mathy. This fork is not affiliated with the original project.
-
+ReBoop is a community revival fork of [IvanMathy/Boop](https://github.com/IvanMathy/Boop) (MIT), the original app by Ivan Mathy. This fork is not affiliated with the original project.
 
 <p align="center">
 
@@ -11,26 +9,17 @@
 
 
 <p align="center">
-  <a href="https://app.bitrise.io/app/b0c493f8b65e1dac"><img src="https://app.bitrise.io/app/b0c493f8b65e1dac/status.svg?token=BoJJDoViYpKy8V_O5P7ljA&branch=main"></a>
-  <a href="https://sonarcloud.io/dashboard?id=IvanMathy_Boop"><img src="https://sonarcloud.io/api/project_badges/measure?project=IvanMathy_Boop&metric=alert_status"></a>
-</p>   
-<p align="center">
-  <a href="https://boop.okat.best/">Website</a>  •  <a href="https://github.com/IvanMathy/Boop/releases">Download from GitHub</a>  •  <a href="https://apps.apple.com/us/app/boop/id1518425043">Get on the Mac App Store</a><br/>
-    <a href="https://github.com/IvanMathy/Boop/blob/main/Boop/Documentation/Readme.md">Documentation</a>  •  <a href="https://github.com/IvanMathy/Boop/tree/main/Scripts">Find more scripts</a>
+  <a href="https://github.com/massy-o/ReBoop/releases">Download from GitHub Releases</a><br/>
+  <a href="https://github.com/massy-o/ReBoop/blob/main/Boop/Documentation/Readme.md">Documentation</a>  •  <a href="https://github.com/massy-o/ReBoop/tree/main/Scripts">Find more scripts</a>
 </p>
 
-### How to get Boop
+### How to get ReBoop
 
-There are four ways to get Boop. Your best bet is either to
-
- - <a href="https://github.com/IvanMathy/Boop/releases">Download from GitHub releases</a> or
- - <a href="https://apps.apple.com/us/app/boop/id1518425043">Download on the Mac App Store</a><br/>.
-
- You can also build it from source, or <a href="https://formulae.brew.sh/cask/boop#default">get it from Homebrew</a>, although that is not officially supported.
+Download the latest release from <a href="https://github.com/massy-o/ReBoop/releases">GitHub Releases</a>, or build it from source.
 
 ### How to build from source
 
-If you're just trying to get Boop, building from source might not be your best bet. Developing new scripts does not require building from source.
+If you're just trying to get ReBoop, building from source might not be your best bet. Developing new scripts does not require building from source.
 
 - Clone or download a copy of the repository
 - Open `Boop/Boop.xcodeproj`
@@ -39,5 +28,5 @@ If you're just trying to get Boop, building from source might not be your best b
 
 ### Documentation
 
-- [Documentation](Boop/Documentation/Readme.md)
-- [Custom scripts](Boop/Documentation/CustomScripts.md)
+- [Documentation](https://github.com/massy-o/ReBoop/blob/main/Boop/Documentation/Readme.md)
+- [Custom scripts](https://github.com/massy-o/ReBoop/blob/main/Boop/Documentation/CustomScripts.md)
