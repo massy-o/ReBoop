@@ -9,20 +9,30 @@
         "bias": -0.2
 	}
 **/
-
-// Inspired by https://stackoverflow.com/a/31536517/2053038
-// Note: it would be good to escape commas, and maybe not just get keys from the first object.
+const Papa = require('@boop/papaparse.js');
 
 function main(state) {
 	try {
-		const delimiter = ',';
 		const data = JSON.parse(state.text);
-		const replacer = (_, value) => value === null ? '' : value
-		const header = Object.keys(data[0])
-		let csv = data.map(row => header.map(fieldName => JSON.stringify(row[fieldName], replacer)).join(delimiter))
-		csv.unshift(header.join(delimiter))
-		state.text = csv.join('\r\n')
+		const rows = Array.isArray(data) ? data : [data];
+
+		if (rows.length === 0) {
+			state.text = "";
+			return;
+		}
+
+		const fields = [];
+		rows.forEach(row => {
+			if (row === null || typeof row !== "object" || Array.isArray(row)) return;
+			Object.keys(row).forEach(key => {
+				if (!fields.includes(key)) fields.push(key);
+			});
+		});
+
+		state.text = fields.length > 0
+			? Papa.unparse(rows, { fields: fields, newline: "\r\n" })
+			: Papa.unparse(rows, { newline: "\r\n" });
 	} catch (error) {
-		state.postError("Invalid JSON.")
+		state.postError("Invalid JSON.");
 	}
 }

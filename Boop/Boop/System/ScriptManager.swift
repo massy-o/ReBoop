@@ -247,7 +247,22 @@ class ScriptManager: NSObject {
     
     static func getBookmarkURL() throws -> URL? {
         
-        guard let data = UserDefaults.standard.data(forKey: ScriptManager.userPreferencesDataKey) else {
+        var data = UserDefaults.standard.data(forKey: ScriptManager.userPreferencesDataKey)
+
+        if data == nil {
+            // Preserve the scripts folder for users migrating from Boop.
+            for domain in ["com.OKatBest.Boop", "com.okatbest.boop"] {
+                guard let legacyData = UserDefaults(suiteName: domain)?.data(forKey: ScriptManager.userPreferencesDataKey) else {
+                    continue
+                }
+
+                UserDefaults.standard.set(legacyData, forKey: ScriptManager.userPreferencesDataKey)
+                data = legacyData
+                break
+            }
+        }
+
+        guard let data = data else {
             // No user path specified, abbandon ship!
             return nil
         }
