@@ -1,0 +1,12 @@
+[
+	{"file":"SortLinesDescending.js","input":"banana\napple\ncherry","expected":"cherry\nbanana\napple"},
+	{"file":"SortLinesByLength.js","input":"ccc\na\nbb","expected":"a\nbb\nccc"},
+	{"file":"NumberLines.js","input":"a\nb","expected":"1. a\n2. b"},
+	{"file":"RemoveLineNumbers.js","input":"1. a\n2) b","expected":"a\nb"},
+	{"file":"RemoveEmptyLines.js","input":"a\n\n  \nb","expected":"a\nb"},
+	{"file":"ExtractURLs.js","input":"see https://example.com/a, and http://foo.jp/x.","expected":"https://example.com/a\nhttp://foo.jp/x"},
+	{"file":"ExtractEmails.js","input":"mail me: a@example.com or b-c@sub.foo.jp!","expected":"a@example.com\nb-c@sub.foo.jp"},
+	{"file":"ExtractNumbers.js","input":"x=42, y=3.14, z=-7","expected":"42\n3.14\n-7"},
+	{"file":"WordFrequency.js","input":"b a b","expected":"b: 2\na: 1"},
+	{"file":"ReverseWordsPerLine.js","input":"hello world\nfoo bar baz","expected":"world hello\nbaz bar foo"}
+]

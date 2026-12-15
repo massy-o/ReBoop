@@ -1,0 +1,14 @@
+[
+	{"file":"PascalCase.js","input":"hello world-foo_bar","expected":"HelloWorldFooBar"},
+	{"file":"PascalCase.js","input":"helloWorld","expected":"HelloWorld"},
+	{"file":"SentenceCase.js","input":"hello WORLD. bye NOW","expected":"Hello world. Bye now"},
+	{"file":"ToggleCase.js","input":"Hello","expected":"hELLO"},
+	{"file":"ConstantCase.js","input":"helloWorld foo","expected":"HELLO_WORLD_FOO"},
+	{"file":"DotCase.js","input":"helloWorld foo","expected":"hello.world.foo"},
+	{"file":"PathCase.js","input":"helloWorld foo","expected":"hello/world/foo"},
+	{"file":"TrainCase.js","input":"helloWorld foo","expected":"Hello-World-Foo"},
+	{"file":"Slugify.js","input":"Héllo, World! 2026","expected":"hello-world-2026"},
+	{"file":"AlternatingCase.js","input":"hello world","expected":"hElLo WoRlD"},
+	{"file":"SecondsToHMS.js","input":"3661","expected":"01:01:01"},
+	{"file":"SecondsToHMS.js","input":"59","expected":"00:00:59"}
+]

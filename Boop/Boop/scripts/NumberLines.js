@@ -1,0 +1,40 @@
+/**
+	{
+		"api":1,
+		"name":"Number Lines",
+		"description":"Prefixes each line with its line number.",
+		"author":"ReBoop",
+		"icon":"counter",
+		"tags":"number,lines,list"
+	}
+**/
+
+function main(state) {
+	try {
+		state.text = transform(state.text);
+	} catch (error) {
+		state.postError(error && error.message ? error.message : "Invalid input.");
+	}
+}
+
+function transform(text) {
+	var lines = splitLines(text);
+	var result = [];
+	for (var i = 0; i < lines.length; i++) {
+		result.push((i + 1) + ". " + lines[i]);
+	}
+	return result.join("\n");
+}
+
+function splitLines(text) {
+	var parts = text.split("\n");
+	var lines = [];
+	for (var i = 0; i < parts.length; i++) {
+		var line = parts[i];
+		if (line.length > 0 && line.charCodeAt(line.length - 1) === 13) {
+			line = line.slice(0, -1);
+		}
+		lines.push(line);
+	}
+	return lines;
+}
